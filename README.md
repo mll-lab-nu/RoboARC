@@ -51,6 +51,8 @@
 <p align="center"><b>Six constraint types:</b> interlocking · narrow passage · assembly · untangling · threading · shape control<br>
 <b>Three robots:</b> ALOHA 2 · Franka Panda with a Robotiq 2F-85 · two Franka Pandas</p>
 
+<p align="center">Related: <a href="https://www.embodied-first-exam.ai/">Embodied First Exam</a> · <a href="https://embodied-olympics.embodied-first-exam.ai/">Embodied Olympics</a></p>
+
 **RoboARC** is a benchmark of physical puzzles for robot manipulation. Many hard manipulation tasks come down to a
 spatial constraint that only a few motions satisfy, such as passing a part through a gap barely wider than itself or
 separating two interlocked parts. RoboARC has 90 such tasks in six constraint types over rigid and soft materials, on
