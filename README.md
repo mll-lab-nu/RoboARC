@@ -19,7 +19,7 @@
   <a href="https://www.microsoft.com/en-us/research/people/jfgao/">Jianfeng Gao</a><sup>2</sup>,
   <a href="https://www.gshi.me/">Guanya Shi</a><sup>4</sup>,
   <a href="https://ruohanzhang.com/">Ruohan Zhang</a><sup>1</sup>,
-  <a href="https://limanling.github.io/">Manling Li</a><sup>1</sup>
+  <a href="https://manlingli.com/">Manling Li</a><sup>1</sup>
 </p>
 
 <p align="center"><sup>1</sup>Northwestern University &nbsp; <sup>2</sup>Microsoft &nbsp; <sup>3</sup>UC Berkeley &nbsp; <sup>4</sup>Carnegie Mellon University<br>
